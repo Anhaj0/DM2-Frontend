@@ -16,6 +16,7 @@ import BudgetReport from './components/reports/BudgetReport';
 import MonthlyReport from './components/reports/MonthlyReport';
 import SavingsProgressReport from './components/reports/SavingsProgressReport';
 import SavingsForecastReport from './components/reports/SavingsForecastReport';
+import logo from './assets/logo.png';
 
 const API_BASE_URL = 'http://localhost:8080/api';
 
@@ -76,6 +77,7 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
+        <img src={logo} alt="Finance Tracker Logo" className="App-logo" />
         <h1>Finance Tracker</h1>
       </header>
       
